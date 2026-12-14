@@ -99,7 +99,7 @@ to rely on Ktorfit or Retrofit.**
 
 ```gradle
 dependencies {
-    implementation("io.github.hadiyarajesh:flower-core:$flowerVersion")
+    implementation("io.github.hadiyarajesh.flower-core:flower-core:$flowerVersion")
 }
 ```
 
